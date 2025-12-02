@@ -11,8 +11,8 @@ const rateLimiter = async (_, res, next) => {
     }
     next();
   } catch (error) {
-    console.error("Rate Limit Error", error);
-    next();
+    console.log("Rate Limit Error", error);
+    next(error);
   }
 };
 
