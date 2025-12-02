@@ -6,7 +6,7 @@ const rateLimiter = async (_, res, next) => {
 
     if (!success) {
       return res.status(429).json({
-        message: "TOo many requests, Please try again later...",
+        message: "Too many requests, Please try again later...",
       });
     }
     next();
